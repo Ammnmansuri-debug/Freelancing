@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>FreelanceHub</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap nav">
+  <a href="#home" class="logo"><i>F</i>FreelanceHub</a>
+  <nav class="links" id="links" aria-label="Main">
+    <a href="#home">Home</a><a href="#freelancers">Find Freelancers</a><a href="#projects">Find Work</a><a href="#categories">Categories</a><a href="#about">About Us</a>
+  </nav>
+  <div class="auth">
+    <button class="btn ghost sm" data-open="login">Login</button>
+    <button class="btn sm" data-open="signup">Sign Up</button>
+    <button class="burger" id="burger" aria-label="Menu" aria-expanded="false">☰</button>
+  </div>
+</div></header>
+
+<main>
+<section id="home" style="padding:0"><div class="wrap hero">
+  <div>
+    <h1>Find the Perfect Freelancer for Your Project</h1>
+    <p>Connect with talented professionals and bring your ideas to life.</p>
+    <form class="search" id="searchForm" role="search">
+      <input id="q" type="search" placeholder="Search for a service, e.g. logo design" aria-label="Search freelancers">
+      <button class="btn" type="submit">Search</button>
+    </form>
+    <div class="chips">Popular:
+      <button class="chip" data-q="Web Design">Web Design</button>
+      <button class="chip" data-q="Logo Design">Logo Design</button>
+      <button class="chip" data-q="Marketing">Marketing</button>
+    </div>
+    <div class="stars">★★★★★ <span style="color:var(--mute)">4.9/5 from 12,000+ happy clients</span></div>
+  </div>
+  <div class="art">
+    <svg viewBox="0 0 300 260" aria-hidden="true"><rect x="30" y="170" width="240" height="14" rx="7" fill="#fff" opacity=".8"/><rect x="95" y="110" width="110" height="62" rx="6" fill="#fff"/><circle cx="150" cy="70" r="30" fill="#f3d5c0"/><path d="M118 62q32-40 64 0v-14q-32-34-64 0z" fill="#3b2a52"/><rect x="120" y="98" width="60" height="22" rx="10" fill="#4f46e5"/></svg>
+    <div class="badge"><b>Your hired freelancer delivered</b><br><span style="color:var(--mute)">Project completed on time</span></div>
+  </div>
+</div></section>
+
+<div class="wrap"><div class="logos"><span>Layers</span><span>Quotient</span><span>Circooles</span><span>Sisyphus</span><span>Catalog</span></div></div>
+
+<section id="categories"><div class="wrap">
+  <div class="head"><div><h2>Big ideas start with the right talent.</h2><p class="sub">Find an expert for every skillset, in one place.</p></div>
+  <button class="link" id="allCats">Explore all categories</button></div>
+  <div class="grid3" id="cats"></div>
+</div></section>
+
+<section id="freelancers" class="alt"><div class="wrap">
+  <div class="head"><div><h2>Exceptional people. Extraordinary work.</h2><p class="sub" id="flSub">Start with trusted professionals who care about your success.</p></div>
+  <button class="link" id="allFl">View all freelancers</button></div>
+  <div class="grid4" id="fl"></div>
+</div></section>
+
+<section id="how"><div class="wrap">
+  <h2>Great work. Four simple steps.</h2><p class="sub">A simple way to hire your ideal expert.</p>
+  <div class="grid4">
+    <div class="step"><b>1</b><h3>Create Your Account</h3><p>Sign up in a few minutes. It’s free to join.</p></div>
+    <div class="step"><b>2</b><h3>Find Your Freelancer</h3><p>Browse profiles, reviews and portfolios.</p></div>
+    <div class="step"><b>3</b><h3>Start Your Project</h3><p>Share your brief and agree on a price.</p></div>
+    <div class="step"><b>4</b><h3>Complete Your Work</h3><p>Review the delivery and pay securely.</p></div>
+  </div>
+</div></section>
+
+<section id="projects" class="alt"><div class="wrap">
+  <div class="head"><div><h2>Your next great project is here.</h2><p class="sub">Discover real work from businesses ready to start.</p></div>
+  <button class="link" id="moreProj">Browse all projects</button></div>
+  <div class="grid3" id="pj"></div>
+</div></section>
+
+<section id="about"><div class="wrap">
+  <h2>Loved by people who build.</h2><p class="sub">Real stories from our clients and freelancers.</p>
+  <div class="grid3">
+    <div class="card quote"><div class="stars" style="margin:0">★★★★★</div><p>FreelanceHub connected us with a designer who understood our vision from day one. The results were beyond what we imagined.</p><b>Jessica Williams</b></div>
+    <div class="card quote"><div class="stars" style="margin:0">★★★★★</div><p>We went from an idea to a beautifully built website in just three weeks. Finding the right developer has never been easier.</p><b>David Kim</b></div>
+    <div class="card quote"><div class="stars" style="margin:0">★★★★★</div><p>The quality of talent is incredible. It feels less like hiring a freelancer and more like finding a true partner.</p><b>Maria Davis</b></div>
+  </div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+  <div class="cta"><div><h2>Ready to Start Your Freelancing Journey?</h2><p>Join thousands of people building their dreams on FreelanceHub.</p></div>
+  <button class="btn white" data-open="signup">Get Started Today</button></div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div class="fg">
+    <div><div class="logo" style="color:#fff"><i>F</i>FreelanceHub</div><p style="max-width:32ch;margin-top:12px">Connecting great talent with great businesses, from anywhere in the world.</p></div>
+    <div><h4>For Clients</h4><a href="#freelancers">Find Freelancers</a><a href="#categories">Browse Categories</a><a href="#how">How It Works</a></div>
+    <div><h4>For Talent</h4><a href="#projects">Find Work</a><a href="#" data-open="signup">Create a Profile</a><a href="#about">Success Stories</a></div>
+    <div><h4>Company</h4><a href="#about">About Us</a><a href="#" data-toast="Contact: hello@freelancehub.example">Contact</a><a href="#" data-toast="Privacy policy coming soon">Privacy Policy</a></div>
+  </div>
+  <div class="copy">© 2026 FreelanceHub. All rights reserved.</div>
+</div></footer>
+
+<dialog id="login"><button class="x" data-close aria-label="Close">×</button>
+  <h3>Welcome back</h3><p class="sub" style="margin:0">Log in to continue.</p>
+  <form data-form="login" novalidate>
+    <label for="le">Email</label><input class="f" id="le" type="email" autocomplete="email">
+    <label for="lp">Password</label><input class="f" id="lp" type="password" autocomplete="current-password">
+    <div class="err" role="alert"></div>
+    <button class="btn" style="width:100%">Login</button>
+    <p style="text-align:center;font-size:14px;color:var(--mute)">New here? <button type="button" class="link" data-open="signup">Create an account</button></p>
+  </form></dialog>
+
+<dialog id="signup"><button class="x" data-close aria-label="Close">×</button>
+  <h3>Create your account</h3><p class="sub" style="margin:0">It’s free and takes a minute.</p>
+  <form data-form="signup" novalidate>
+    <label for="sn">Full name</label><input class="f" id="sn" autocomplete="name">
+    <label for="se">Email</label><input class="f" id="se" type="email" autocomplete="email">
+    <label for="sp">Password (8+ characters)</label><input class="f" id="sp" type="password" autocomplete="new-password">
+    <div class="err" role="alert"></div>
+    <button class="btn" style="width:100%">Sign Up</button>
+    <p style="text-align:center;font-size:14px;color:var(--mute)">Have an account? <button type="button" class="link" data-open="login">Login</button></p>
+  </form></dialog>
+
+<dialog id="info"><button class="x" data-close aria-label="Close">×</button><div id="infoBody"></div></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
